@@ -4,14 +4,14 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const education = [
   {
-    title: 'BBA',
-    detail: 'Business and marketing foundation with a practical focus on brand thinking, operations, and campaign execution.',
-    meta: 'Marketing · Operations · Branding',
+    title: 'Bachelor of Technology',
+    detail: 'Computer Science Engineering — Bharath Institute of Higher Education and Research',
+    meta: '2024',
   },
   {
     title: 'Video Editing & Motion Practice',
     detail: 'Hands-on post-production workflow across short-form, long-form, captions, color, sound, and motion graphics.',
-    meta: 'Premiere Pro · After Effects · DaVinci Resolve',
+    meta: 'Premiere Pro · After Effects',
   },
 ]
 

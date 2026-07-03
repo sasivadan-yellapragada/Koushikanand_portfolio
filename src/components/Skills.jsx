@@ -11,7 +11,7 @@ const skillCategories = [
   {
     icon: Wand2,
     title: 'Post Production',
-    tags: ['Motion Graphics', 'Color Correction', 'Audio Editing', 'Captions', 'Text-based Editing', 'Infographics'],
+    tags: ['Motion Graphics', 'Color Correction', 'Audio Editing', 'Captions', 'Text-based Editing', 'Infographics', 'Sound Design'],
   },
   {
     icon: Megaphone,
@@ -26,7 +26,7 @@ const skillCategories = [
 ]
 
 const software = [
-  'Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Illustrator', 'Canva', 'Filmora',
+  'Premiere Pro', 'After Effects', 'Gemini', 'Storyboarding through AI', 'Canva', 'Filmora',
 ]
 
 function Skills() {

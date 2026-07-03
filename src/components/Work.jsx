@@ -4,46 +4,46 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const categories = [
   'All',
-  'Long-form Videos',
-  'Podcasts',
   'Documentary Style',
   'AI Storyboarding & Animation',
+  'Long-Form Style',
+  'Podcast',
 ]
 
 const projects = [
   {
-    title: 'Signature Long-form Edit',
+    title: 'AI Storyboarding & Animation',
     videoTitle: 'Take This Simple Step for a Great 2026 | Sadhguru',
-    description: 'Narrative-driven long-form cut built around pacing, retention, and clean visual rhythm.',
-    category: 'Long-form Videos',
-    tools: 'Premiere Pro · After Effects',
+    description: 'High-retention storytelling powered by AI-generated storyboards, custom motion graphics, and dynamic visual pacing.',
+    category: 'AI Storyboarding & Animation',
+    tools: 'After Effects · Premiere Pro · AI Tools',
     href: 'https://youtu.be/i2l3-kOpU18?si=lZ1RZm6-E6eygNlE',
     thumbnail: 'https://i.ytimg.com/vi/i2l3-kOpU18/hqdefault.jpg',
     featured: true,
   },
   {
-    title: 'Podcast Episode Edit',
+    title: 'Documentary Cut',
     videoTitle: 'Everything You Thought About Tantra is Wrong | Sadhguru',
-    description: 'Multi-cam style episode edit with dynamic pacing, B-roll support, and polished audio flow.',
-    category: 'Podcasts',
-    tools: 'Premiere Pro · DaVinci Resolve',
+    description: 'Documentary-style cut focusing on immersive storytelling pacing, multi-cam narrative flow, and polished cinematic B-roll integration.',
+    category: 'Documentary Style',
+    tools: 'Premiere Pro · Flow · Gemini · Photoshop',
     href: 'https://youtu.be/cmXK8VscjBY?si=zIsSNdMCu5NDBf_W',
     thumbnail: 'https://i.ytimg.com/vi/cmXK8VscjBY/hqdefault.jpg',
   },
   {
-    title: 'Documentary Feature',
+    title: 'Signature Long Form Edit',
     videoTitle: 'Alia Bhatt Asks Sadhguru About Parenting & Fear of Failure | 4K UHD',
     description: 'Documentary-style conversational edit with layered storytelling and premium pacing.',
-    category: 'Documentary Style',
+    category: 'Long-Form Style',
     tools: 'Premiere Pro · After Effects',
     href: 'https://youtu.be/p56ljbChjeg?si=etkjLgdtHLdW9Sov',
     thumbnail: 'https://i.ytimg.com/vi/p56ljbChjeg/hqdefault.jpg',
   },
   {
-    title: 'AI Storyboarding & Animation',
+    title: 'Podcast Episode Edit',
     videoTitle: 'Sadhguru 360 - Ep #1: Did Ancient Mystics Know More Than Modern Scientists? | 4K UHD',
     description: 'AI-assisted storyboarding and animation-led sequencing for an immersive episode format.',
-    category: 'AI Storyboarding & Animation',
+    category: 'Podcast',
     tools: 'Storyboarding · Animation · Motion',
     href: 'https://youtu.be/vkow6IyuaVo?si=eizbZAOapnsFZiSW',
     thumbnail: 'https://i.ytimg.com/vi/vkow6IyuaVo/hqdefault.jpg',
@@ -86,11 +86,10 @@ function Work() {
             <button
               key={cat}
               onClick={() => setActive(cat)}
-              className={`rounded-full px-4 py-2 text-sm transition backdrop-blur ${
-                active === cat
-                  ? 'bg-white text-black'
-                  : 'glass text-white/70 hover:text-white'
-              }`}
+              className={`rounded-full px-4 py-2 text-sm transition backdrop-blur ${active === cat
+                ? 'bg-white text-black'
+                : 'glass text-white/70 hover:text-white'
+                }`}
             >
               {cat}
             </button>
@@ -118,9 +117,8 @@ function ProjectCard({ project, index }) {
       target="_blank"
       rel="noreferrer"
       aria-label={`Open ${project.title} on YouTube`}
-      className={`group relative overflow-hidden rounded-3xl glass text-left transition-all duration-700 hover:-translate-y-1 hover:border-[#4F8CFF]/35 ${
-        project.featured && index === 0 ? 'lg:col-span-2' : ''
-      }`}
+      className={`group relative overflow-hidden rounded-3xl glass text-left transition-all duration-700 hover:-translate-y-1 hover:border-[#4F8CFF]/35 ${project.featured && index === 0 ? 'lg:col-span-2' : ''
+        }`}
       style={{
         opacity: isVisible ? 1 : 0,
         filter: isVisible ? 'blur(0px)' : 'blur(8px)',
